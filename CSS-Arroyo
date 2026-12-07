@@ -492,8 +492,8 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: #HEX !important;
-color: #HEX !important;
+background: #135455 !important;
+color: #a7d664 !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 0;
@@ -506,7 +506,7 @@ img[src*="cave/default"] {
 content: url('IMG LINK') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
-color: #HEX !important; }
+color: #22c37b !important; }
 
 table#pride.table .xsmall
 {font-size: 12px !important;}
@@ -539,8 +539,8 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #HEX !important;
-color: #HEX !important;
+background: #135455 !important;
+color: #bef275 !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 5px;
@@ -556,8 +556,8 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: #HEX !important;
-color: #HEX !important;
+background: #135455 !important;
+color: #bef275 !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 5px;
@@ -573,8 +573,8 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background: #HEX !important;
-color: #HEX !important;
+background: #135455 !important;
+color: #bef275 !important;
 border: none !important;
 border-radius: 0px !important;
 padding: 5px;
@@ -591,7 +591,12 @@ height: 250px; }
 /* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
-	
+
+/* Cute Green Flying Butterfly - https://www.cursors-4u.com/cursor/cute-green-flying-butterfly */
+* {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/cute-green-flying-butterfly-58dce8a0-css.webp') 0 0, auto !important;
+}
+/* End www.Cursors-4U.com Code */
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
