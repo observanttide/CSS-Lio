@@ -341,14 +341,14 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #HEX !important;
-color: #HEX !important;
+background: #1f4b3c !important;
+color: #47d664 !important;
 border: 3px double #HEX !important;
 border-radius: 0px !important;  }
 
 div.left {
-background: #HEX !important;
-color: #HEX !important;
+background: #1f4b3c !important;
+color: #47d664 !important;
 border: none !important;
 border-radius: 0px !important; }
 
@@ -371,8 +371,8 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #HEX !important;
-color: #HEX !important;
+background: #135455 !important;
+color: #47d664 !important;
 border: none !important;
 border-radius: 0px !important; }
 
@@ -382,17 +382,17 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #HEX;
+background: #1f4b3c;
 border-radius: 0px !important; }
 
 .inner-table .left {
-background: #HEX !important;
+background: #1f4b3c !important;
 border-radius: 0px !important;  }
 
 .inner-table .right {
-background: #HEX !important;
+background: #1f4b3c !important;
 border-radius: 0px !important; 
-color: #HEX !important; } 
+color: #22c37b !important; } 
 
 .right_odd {
 background: none !important; }
@@ -425,18 +425,18 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #HEX !important;
+background: #135455X !important;
 border: none !important;
 border-radius: 0px !important;
-color: #HEX !important;
+color:#bef275 !important;
 text-shadow: none !important; }
  
 /* CAVE NAMES - changes the color of of where cave names are displayed */
  
 .cave-grid,
 .mound-grid {
-background: #HEX !important;
-color: #HEX !important;
+background:#1f4b3c !important;
+color:#a7d664 !important;
 border: none !important;
 border-radius: 0px !important; }
 
@@ -454,7 +454,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png')!important;
+content: url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png')!important;
 width: 75px;
 height: 75px; }
 
@@ -465,56 +465,19 @@ content: url('https://static.lioden.com/images/items/Other/app_gregariousmarks.p
 width: 75px;
 height: 75px; }
 
-/* If you want each of your caves to have different pictures, use these, otherwise,
-delete, make sure to fill in the 'CAVEID' section */
-
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
-height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important; 
-width: 258px !important;
-height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
-height: auto !important; }
-
-/* This changes the image of each respective icon
-delete the width and height sections if you're using images that are 120 x 60*/
-div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
-div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
-div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
-
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('LINK') !important;
+content:url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('LINK') !important;
+content:url('https://i.ibb.co/zhYWt6gV/Untitled1312-20261206185809.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
-
-/* Use this for specific mounds to be different images, just copy/paste */
-
-a[href$="mound.php?id=MOUNDID"] img {
-content:url('IMG LINK') !important;
-background-size: cover;
-width: 100%;
-height: auto; }
 
 /* CAVE COMPATIBILITY
 featured-lion changes the colors behind your featured lion, literally the strip of text where 
